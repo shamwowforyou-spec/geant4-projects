@@ -1,0 +1,44 @@
+# Build directories
+build/
+Build/
+BUILD/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+
+# Geant4 output files
+*.root
+*.ps
+*.eps
+*.pdf
+*.png
+*.jpg
+*.gif
+G4*.dat
+*.mac~
+
+# Log files
+*.log
+*.err
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*~
+*.tmp
+*.bak
